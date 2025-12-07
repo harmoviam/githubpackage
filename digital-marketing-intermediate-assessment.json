@@ -1,0 +1,156 @@
+{
+  "course": "Digital Marketing Strategy & Analytics",
+  "level": "Intermediate",
+  "assessment": {
+    "multiple_choice": [
+      {
+        "question": "In Google Analytics 4, what is the primary difference between an event and a conversion?",
+        "options": [
+          "Events are automatic, conversions are manual",
+          "Conversions are marked events that represent important business goals",
+          "Events track page views, conversions track purchases only",
+          "There is no difference; they are the same thing"
+        ],
+        "correct_answer": "Conversions are marked events that represent important business goals",
+        "explanation": "In GA4, conversions are events that you mark as important for your business. Any event can be marked as a conversion, allowing flexibility in tracking key actions beyond just purchases."
+      },
+      {
+        "question": "What is the primary purpose of a marketing attribution model?",
+        "options": [
+          "To calculate total marketing spend",
+          "To determine which marketing channels and touchpoints contribute to conversions",
+          "To measure website traffic only",
+          "To schedule social media posts"
+        ],
+        "correct_answer": "To determine which marketing channels and touchpoints contribute to conversions",
+        "explanation": "Attribution models assign credit to different marketing touchpoints in a customer's journey, helping marketers understand which channels and interactions drive conversions."
+      },
+      {
+        "question": "Which PPC bidding strategy is best for maximizing conversions with a target CPA?",
+        "options": [
+          "Manual CPC bidding",
+          "Target CPA (Cost Per Acquisition)",
+          "CPM (Cost Per Mille)",
+          "Enhanced CPC"
+        ],
+        "correct_answer": "Target CPA (Cost Per Acquisition)",
+        "explanation": "Target CPA bidding automatically sets bids to help get as many conversions as possible at the target cost-per-acquisition you set, optimizing for conversion volume within budget constraints."
+      },
+      {
+        "question": "What does 'lookalike audience' mean in Facebook/Instagram advertising?",
+        "options": [
+          "An audience that looks similar to your existing customers",
+          "An audience based on competitor analysis",
+          "A custom audience created from your customer data that finds new people similar to your best customers",
+          "An audience of people who have visited your website"
+        ],
+        "correct_answer": "A custom audience created from your customer data that finds new people similar to your best customers",
+        "explanation": "Lookalike audiences use machine learning to find new people who share similar characteristics, behaviors, and interests with your existing customers, expanding reach to high-quality prospects."
+      },
+      {
+        "question": "In email marketing, what is the recommended approach for list segmentation?",
+        "options": [
+          "Send the same email to everyone",
+          "Segment based on demographics, behavior, purchase history, and engagement levels",
+          "Only segment by age",
+          "Never segment; personalization doesn't work"
+        ],
+        "correct_answer": "Segment based on demographics, behavior, purchase history, and engagement levels",
+        "explanation": "Effective segmentation uses multiple criteria (demographics, behavior, purchase history, engagement) to deliver relevant content, improving open rates, click-through rates, and conversions."
+      },
+      {
+        "question": "What is the primary benefit of implementing marketing automation?",
+        "options": [
+          "Eliminates the need for marketing teams",
+          "Reduces marketing costs to zero",
+          "Enables personalized, timely communication at scale while improving efficiency",
+          "Only works for large enterprises"
+        ],
+        "correct_answer": "Enables personalized, timely communication at scale while improving efficiency",
+        "explanation": "Marketing automation allows businesses to deliver personalized messages to the right people at the right time, nurture leads through the funnel, and improve efficiency by automating repetitive tasks."
+      }
+    ],
+    "coding_tasks": [
+      {
+        "task": "Create a JavaScript function that calculates the Customer Lifetime Value (CLV) using the formula: CLV = (Average Order Value × Purchase Frequency × Customer Lifespan). The function should also calculate the CLV with a discount rate for more advanced analysis. Include error handling for invalid inputs.",
+        "starter_code": "function calculateCLV(averageOrderValue, purchaseFrequency, customerLifespan, discountRate = 0) {\n    // Your code here\n    // If discountRate is provided, use: CLV = (AOV × Frequency × Lifespan) / (1 + discountRate)^Lifespan\n}",
+        "expected_output": "Function returns CLV as a number, with optional discount rate calculation",
+        "evaluation_criteria": [
+          "Correctly implements CLV formula: AOV × Frequency × Lifespan",
+          "Handles discount rate calculation when provided",
+          "Validates input parameters (positive numbers, reasonable ranges)",
+          "Returns appropriate error messages for invalid inputs",
+          "Handles edge cases (zero values, negative numbers)"
+        ]
+      },
+      {
+        "task": "Write a Python script that analyzes email campaign performance data. The script should read a CSV file with columns: 'email', 'opened', 'clicked', 'converted' and calculate: open rate, click-through rate, conversion rate, and revenue per email sent. Output results to a formatted report.",
+        "starter_code": "import pandas as pd\n\ndef analyze_email_campaign(csv_file):\n    # Your code here\n    # Read CSV, calculate metrics, generate report\n    pass",
+        "expected_output": "Formatted report showing open rate, CTR, conversion rate, and revenue metrics",
+        "evaluation_criteria": [
+          "Correctly reads and parses CSV file",
+          "Calculates open rate: (opened emails / total emails) × 100",
+          "Calculates CTR: (clicked emails / opened emails) × 100",
+          "Calculates conversion rate: (converted / total) × 100",
+          "Calculates revenue per email sent",
+          "Generates clear, formatted output report",
+          "Handles missing data and errors gracefully"
+        ]
+      }
+    ],
+    "scenario_questions": [
+      {
+        "scenario": "A SaaS company has a multi-touch attribution challenge. Their customer journey typically involves: 1) Google search ad (first touch), 2) Blog content read (middle touch), 3) Email nurture sequence (middle touch), 4) LinkedIn retargeting ad (last touch), 5) Conversion. They're currently using last-click attribution and want to optimize their marketing mix.",
+        "question": "Explain which attribution model would be most appropriate for this business and why. Describe how changing attribution models would impact budget allocation across channels and what steps they should take to implement the new model.",
+        "model_answer": "For a SaaS company with a complex, multi-touch journey, a data-driven or position-based attribution model would be most appropriate. Last-click undervalues awareness and nurturing channels. Position-based (40% first touch, 40% last touch, 20% middle) or data-driven (uses machine learning based on actual conversion paths) better reflects the customer journey. Impact: Google search and LinkedIn would receive less credit, while content marketing and email would receive more budget allocation. Implementation steps: 1) Collect sufficient conversion data (minimum 600 conversions), 2) Set up multi-channel tracking in analytics, 3) Test different models in parallel, 4) Analyze channel contribution under each model, 5) Gradually shift budget based on insights, 6) Monitor performance and adjust. This will likely increase investment in content and email while optimizing paid search spend."
+      },
+      {
+        "scenario": "An e-commerce business notices their email open rates have declined from 28% to 18% over 6 months, while their list has grown by 40%. Their unsubscribe rate is also increasing. They send 3 promotional emails per week.",
+        "question": "Diagnose the root causes of declining email performance and create a comprehensive action plan to improve engagement, including specific tactics, metrics to monitor, and a timeline for implementation.",
+        "model_answer": "Root causes: 1) List fatigue from over-mailing (3x/week is high frequency), 2) Poor list quality from rapid growth (may include unengaged subscribers), 3) Lack of segmentation leading to irrelevant content, 4) Possible deliverability issues, 5) Subject line fatigue. Action plan: 1) Implement preference center (reduce frequency to 1-2x/week, allow subscribers to choose topics), 2) Clean list (remove inactive subscribers - no opens in 90+ days), 3) Segment by engagement, purchase history, and preferences, 4) A/B test subject lines and send times, 5) Improve content relevance and value (educational content, not just promotions), 6) Implement re-engagement campaign for inactive subscribers, 7) Set up email authentication (SPF, DKIM, DMARC), 8) Monitor metrics: open rate, CTR, unsubscribe rate, spam complaints, deliverability rate, revenue per email. Timeline: Week 1-2: List cleaning and segmentation setup. Week 3-4: Preference center and frequency reduction. Week 5-8: Content improvements and A/B testing. Ongoing: Monitor and optimize. Expected improvement: Open rates should increase to 22-25% within 8-12 weeks."
+      }
+    ],
+    "short_answer": [
+      {
+        "question": "Explain the difference between first-party, second-party, and third-party data in digital marketing. Provide examples of each and explain why first-party data is becoming increasingly important.",
+        "model_answer": "First-party data is collected directly from your customers (website analytics, CRM, email interactions, purchase history). Second-party data is first-party data shared between trusted partners (publisher sharing audience data with advertiser). Third-party data is aggregated from multiple sources and sold by data providers (demographic data, behavioral data from data brokers). First-party data is increasingly important due to: privacy regulations (GDPR, CCPA), cookie deprecation, better accuracy and relevance, direct customer relationship, and higher trust. Examples: First-party - customer purchase history, email engagement; Second-party - airline sharing frequent flyer data with hotel partner; Third-party - data aggregator selling consumer behavior profiles."
+      },
+      {
+        "question": "Describe the concept of 'marketing funnel' and explain how digital marketing tactics differ at each stage (awareness, consideration, conversion, retention).",
+        "model_answer": "The marketing funnel represents the customer journey from initial awareness to loyal customer. Awareness stage: Goal is brand discovery and education. Tactics include SEO, content marketing, social media, display ads, PR. Content focuses on solving problems, not selling. Consideration stage: Goal is building interest and comparison. Tactics include retargeting ads, email nurture sequences, case studies, webinars, comparison content. Content addresses specific needs and objections. Conversion stage: Goal is purchase/action. Tactics include landing pages, promotional emails, limited-time offers, sales calls, free trials. Content is conversion-focused with clear CTAs. Retention stage: Goal is repeat business and advocacy. Tactics include loyalty programs, personalized emails, customer communities, referral programs, upselling. Content focuses on value, support, and relationship building."
+      },
+      {
+        "question": "What is the purpose of UTM parameters in digital marketing campaigns? Provide examples of how to structure UTM parameters for different campaign types.",
+        "model_answer": "UTM (Urchin Tracking Module) parameters are tags added to URLs to track the source, medium, and campaign name of website traffic in analytics tools. They help attribute traffic and conversions to specific marketing efforts. Structure: ?utm_source=SOURCE&utm_medium=MEDIUM&utm_campaign=CAMPAIGN&utm_term=KEYWORD&utm_content=CONTENT. Examples: Email campaign: ?utm_source=newsletter&utm_medium=email&utm_campaign=spring_sale&utm_content=cta_button. Facebook ad: ?utm_source=facebook&utm_medium=social&utm_campaign=product_launch&utm_content=video_ad. Google Ads: ?utm_source=google&utm_medium=cpc&utm_campaign=brand_keywords&utm_term=shoes. Best practices: Use consistent naming conventions, lowercase, no spaces (use underscores), keep it simple and readable."
+      }
+    ],
+    "true_false": [
+      {
+        "statement": "Marketing automation can only be used for email campaigns.",
+        "correct_answer": false,
+        "explanation": "Marketing automation extends beyond email to social media posting, lead scoring, CRM updates, content personalization, ad retargeting, and multi-channel campaign orchestration."
+      },
+      {
+        "statement": "A high bounce rate always indicates a problem with your website or marketing.",
+        "correct_answer": false,
+        "explanation": "Bounce rate context matters. A blog post with high bounce rate but long time-on-page and low exit rate may indicate successful content consumption. High bounce on landing pages or product pages is more concerning."
+      },
+      {
+        "statement": "Retargeting campaigns typically have lower conversion rates but higher ROI than prospecting campaigns.",
+        "correct_answer": false,
+        "explanation": "Retargeting campaigns typically have HIGHER conversion rates because they target people already familiar with your brand. They often show better ROI due to lower acquisition costs and higher intent."
+      },
+      {
+        "statement": "Marketing attribution models should be changed frequently to get the most accurate data.",
+        "correct_answer": false,
+        "explanation": "Frequent changes to attribution models make it difficult to compare performance over time. Choose an appropriate model, stick with it for meaningful periods, and use it consistently for decision-making while understanding its limitations."
+      },
+      {
+        "statement": "Customer Lifetime Value (CLV) should be a key metric in determining marketing budget allocation.",
+        "correct_answer": true,
+        "explanation": "CLV helps determine how much you can profitably spend to acquire a customer. If CLV is $500 and acquisition cost is $50, you have healthy margins. This guides budget allocation and channel investment decisions."
+      }
+    ]
+  }
+}
+

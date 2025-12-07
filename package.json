@@ -1,0 +1,26 @@
+{
+  "name": "harmoviajobs",
+  "version": "1.0.0",
+  "description": "Modern job portal with online learning system",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && node index.js",
+    "client": "cd client && npm start",
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "build": "cd client && npm install && npm run build && cd ../server && npm install",
+    "deploy:cloud-run": "bash deploy-cloud-run.sh",
+    "deploy:app-engine": "bash deploy-app-engine.sh"
+  },
+  "keywords": [
+    "job portal",
+    "react",
+    "node"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {}
+}

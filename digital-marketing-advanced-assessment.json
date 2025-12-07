@@ -1,0 +1,203 @@
+{
+  "course": "Advanced Digital Marketing & Marketing Technology",
+  "level": "Advanced",
+  "assessment": {
+    "multiple_choice": [
+      {
+        "question": "In a data-driven attribution model, how does the algorithm determine credit assignment?",
+        "options": [
+          "It uses equal credit distribution across all touchpoints",
+          "It uses machine learning to analyze conversion paths and assign credit based on actual contribution to conversions",
+          "It always gives 100% credit to the last touchpoint",
+          "It uses a fixed 40-20-40 rule for first-middle-last touchpoints"
+        ],
+        "correct_answer": "It uses machine learning to analyze conversion paths and assign credit based on actual contribution to conversions",
+        "explanation": "Data-driven attribution uses machine learning algorithms to analyze all conversion paths in your data, identifying patterns and assigning credit to touchpoints based on their actual contribution to conversions, not fixed rules."
+      },
+      {
+        "question": "What is the primary challenge with third-party cookie deprecation for digital marketers?",
+        "options": [
+          "Increased website load times",
+          "Loss of cross-site tracking and retargeting capabilities, requiring shift to first-party data strategies",
+          "Higher advertising costs",
+          "Reduced email deliverability"
+        ],
+        "correct_answer": "Loss of cross-site tracking and retargeting capabilities, requiring shift to first-party data strategies",
+        "explanation": "Third-party cookie deprecation eliminates cross-site tracking, impacting retargeting, audience building, and measurement. Marketers must pivot to first-party data, contextual targeting, and privacy-compliant solutions like Google's Privacy Sandbox."
+      },
+      {
+        "question": "In programmatic advertising, what is the difference between open RTB and private marketplace (PMP)?",
+        "options": [
+          "Open RTB is more expensive than PMP",
+          "Open RTB is public auction with many buyers, PMP is invitation-only with premium inventory and negotiated deals",
+          "PMP only works for display ads, open RTB works for all ad types",
+          "There is no difference; they are the same"
+        ],
+        "correct_answer": "Open RTB is public auction with many buyers, PMP is invitation-only with premium inventory and negotiated deals",
+        "explanation": "Open RTB (Real-Time Bidding) is a public auction where many advertisers bid on ad inventory in real-time. PMP (Private Marketplace) is an invitation-only environment with premium inventory, guaranteed deals, and negotiated pricing between publishers and select advertisers."
+      },
+      {
+        "question": "What is the primary purpose of a Customer Data Platform (CDP) in modern marketing?",
+        "options": [
+          "To manage social media accounts",
+          "To create advertising creatives",
+          "To unify customer data from multiple sources into unified profiles for personalized marketing across channels",
+          "To track website analytics only"
+        ],
+        "correct_answer": "To unify customer data from multiple sources into unified profiles for personalized marketing across channels",
+        "explanation": "A CDP collects, unifies, and activates customer data from multiple sources (CRM, email, web, mobile, transactions) to create comprehensive customer profiles, enabling personalized, cross-channel marketing experiences."
+      },
+      {
+        "question": "In marketing mix modeling (MMM), what does 'baseline' represent?",
+        "options": [
+          "The minimum marketing spend required",
+          "Sales that would occur without any marketing activities (organic/seasonal factors)",
+          "The average conversion rate",
+          "The starting budget for campaigns"
+        ],
+        "correct_answer": "Sales that would occur without any marketing activities (organic/seasonal factors)",
+        "explanation": "In MMM, baseline represents the underlying sales that would happen naturally without marketing influence - including brand equity, seasonality, economic factors, and word-of-mouth. Marketing impact is measured above this baseline."
+      },
+      {
+        "question": "What is the key difference between incrementality testing and A/B testing?",
+        "options": [
+          "Incrementality testing measures true causal impact by comparing test and control groups, while A/B testing compares variants",
+          "A/B testing is more accurate than incrementality testing",
+          "They are the same thing with different names",
+          "Incrementality testing only works for email campaigns"
+        ],
+        "correct_answer": "Incrementality testing measures true causal impact by comparing test and control groups, while A/B testing compares variants",
+        "explanation": "Incrementality testing uses a true control group (no treatment) vs test group (treatment) to measure the actual causal impact of marketing. A/B testing compares different variants but doesn't measure true incrementality - some conversions would have happened anyway."
+      },
+      {
+        "question": "In the context of marketing technology stacks, what does 'data activation' mean?",
+        "options": [
+          "Turning on data collection",
+          "Using unified customer data to deliver personalized experiences across marketing channels in real-time",
+          "Deleting old data",
+          "Backing up data"
+        ],
+        "correct_answer": "Using unified customer data to deliver personalized experiences across marketing channels in real-time",
+        "explanation": "Data activation is the process of taking unified customer data and using it to power personalized marketing actions across channels (email, ads, website, etc.) in real-time, turning insights into actionable customer experiences."
+      }
+    ],
+    "coding_tasks": [
+      {
+        "task": "Build a marketing attribution calculator that implements multiple attribution models (first-touch, last-touch, linear, time-decay, position-based). Given a customer journey with touchpoints and their timestamps, calculate credit allocation for each touchpoint under each model. Include a function to compare results across models.",
+        "starter_code": "function calculateAttribution(touchpoints, model = 'last-touch') {\n    // touchpoints: [{channel: 'google', timestamp: '2024-01-01', value: 100}]\n    // models: 'first-touch', 'last-touch', 'linear', 'time-decay', 'position-based'\n    // Your code here\n}",
+        "expected_output": "Object with credit allocation for each touchpoint based on selected model, plus comparison function",
+        "evaluation_criteria": [
+          "Correctly implements first-touch (100% to first)",
+          "Correctly implements last-touch (100% to last)",
+          "Correctly implements linear (equal distribution)",
+          "Correctly implements time-decay (more credit to recent touchpoints)",
+          "Correctly implements position-based (40% first, 40% last, 20% middle)",
+          "Handles edge cases (single touchpoint, multiple same-channel touches)",
+          "Provides comparison function across all models",
+          "Properly handles timestamps for time-decay calculation"
+        ]
+      },
+      {
+        "task": "Create a Python class for Marketing Mix Modeling that can: 1) Load historical marketing spend and sales data, 2) Fit a regression model to estimate channel effectiveness, 3) Calculate ROI for each channel, 4) Optimize budget allocation to maximize revenue within constraints. Use scikit-learn for modeling.",
+        "starter_code": "import pandas as pd\nimport numpy as np\nfrom sklearn.linear_model import LinearRegression\nfrom scipy.optimize import minimize\n\nclass MarketingMixModel:\n    def __init__(self):\n        # Your code here\n        pass\n    \n    def fit(self, data):\n        # Fit model to historical data\n        pass\n    \n    def calculate_roi(self):\n        # Calculate ROI per channel\n        pass\n    \n    def optimize_budget(self, total_budget, constraints=None):\n        # Optimize budget allocation\n        pass",
+        "expected_output": "Working MMM class with fit, ROI calculation, and budget optimization methods",
+        "evaluation_criteria": [
+          "Correctly loads and preprocesses data (spend by channel, sales, external factors)",
+          "Implements regression model to estimate channel coefficients",
+          "Calculates ROI: (incremental revenue - spend) / spend for each channel",
+          "Implements budget optimization with constraints (min/max per channel, total budget)",
+          "Handles multicollinearity and model diagnostics",
+          "Includes proper error handling and validation",
+          "Returns actionable budget allocation recommendations"
+        ]
+      },
+      {
+        "task": "Develop a real-time personalization engine that: 1) Tracks user behavior (page views, time on site, previous purchases), 2) Scores user intent in real-time, 3) Serves personalized content recommendations based on score. Use JavaScript with localStorage for client-side tracking and a recommendation algorithm.",
+        "starter_code": "class PersonalizationEngine {\n    constructor() {\n        this.userProfile = this.loadProfile();\n    }\n    \n    trackBehavior(event, data) {\n        // Track user behavior\n    }\n    \n    calculateIntentScore() {\n        // Calculate intent score 0-100\n    }\n    \n    getRecommendations() {\n        // Return personalized content based on score\n    }\n}",
+        "expected_output": "Working personalization engine with behavior tracking, intent scoring, and content recommendations",
+        "evaluation_criteria": [
+          "Tracks key behaviors (page views, time on site, scroll depth, clicks)",
+          "Calculates intent score based on behavior patterns",
+          "Stores user profile in localStorage",
+          "Serves different content recommendations based on score ranges",
+          "Updates recommendations in real-time as behavior changes",
+          "Handles new vs returning users",
+          "Includes privacy considerations (opt-out, data expiration)"
+        ]
+      }
+    ],
+    "scenario_questions": [
+      {
+        "scenario": "A global e-commerce company with $50M annual marketing spend across 15 channels is struggling with attribution. They use last-click attribution, but their CMO suspects this undervalues upper-funnel channels. They have 2+ years of historical data, 500K+ monthly conversions, and advanced analytics infrastructure. They're considering implementing data-driven attribution but are concerned about data requirements and implementation complexity.",
+        "question": "Develop a comprehensive attribution strategy that addresses: 1) Whether data-driven attribution is feasible and what alternatives exist, 2) Implementation roadmap with technical requirements, 3) How to handle multi-device and cross-channel customer journeys, 4) Expected impact on channel budget allocation and how to manage stakeholder expectations, 5) Measurement framework to validate the new model's effectiveness.",
+        "model_answer": "Feasibility: With 500K+ monthly conversions and 2+ years of data, data-driven attribution is highly feasible (Google requires 600+ conversions, they exceed this). Alternatives: Multi-touch models (linear, time-decay, position-based) as interim solutions. Implementation: Phase 1 (Weeks 1-4): Data audit - ensure all channels have proper tracking (UTM, pixels, server-side tracking), implement enhanced measurement in GA4, set up conversion events. Phase 2 (Weeks 5-8): Enable data-driven attribution in GA4, run parallel with last-click for comparison, implement cross-device tracking via User-ID. Phase 3 (Weeks 9-12): Build custom attribution model if needed, integrate with marketing platforms (Google Ads, Facebook, etc.), train team on new metrics. Multi-device/cross-channel: Implement User-ID tracking, use deterministic matching (email, phone) and probabilistic (device fingerprinting), leverage CDP for identity resolution, use server-side tracking to reduce cookie dependency. Budget impact: Upper-funnel channels (display, video, social awareness) will show increased value (likely 20-40% credit increase), search and direct may decrease (10-20% credit reduction). Create transition plan: Start with 10% budget reallocation, monitor for 4-6 weeks, gradually increase. Stakeholder management: Present side-by-side comparison data, show incremental value of upper-funnel, set expectations for 3-6 month transition period, create dashboard showing both models. Validation: Run incrementality tests on reallocated channels, compare predicted vs actual performance, measure overall revenue impact, track customer acquisition cost changes, monitor customer lifetime value trends."
+      },
+      {
+        "scenario": "A B2B SaaS company wants to implement account-based marketing (ABM) at scale. They have 5,000 target accounts, limited sales resources (can only deeply engage 200 accounts), and need to prove ROI within 6 months. Their current marketing is broad-based and generates many low-quality leads.",
+        "question": "Design a scalable ABM strategy that includes: 1) Account selection and prioritization methodology, 2) Technology stack requirements and integration points, 3) Multi-channel engagement playbooks for different account tiers, 4) Measurement framework with leading and lagging indicators, 5) Resource allocation and team structure recommendations.",
+        "model_answer": "Account Selection: Use predictive scoring combining firmographic (company size, industry, tech stack), technographic (tools they use), intent data (content consumption, search behavior), and engagement signals. Tier accounts: Tier 1 (200 accounts) - high-value, high-fit, high-intent = sales-led ABM with personalized campaigns. Tier 2 (1,000 accounts) - high-value, medium-fit = marketing-led ABM with scaled personalization. Tier 3 (3,800 accounts) - programmatic ABM with automated nurture. Technology Stack: ABM platform (Terminus, 6sense, or Demandbase), CRM (Salesforce with ABM apps), marketing automation (HubSpot/Marketo with ABM features), intent data provider (Bombora, G2), sales engagement (Outreach.io), analytics (Tableau for ABM dashboards). Integration: Connect all tools via APIs, ensure data sync between systems, implement account-level tracking. Engagement Playbooks: Tier 1: 1:1 personalized emails from sales, custom content, direct mail, executive engagement, personalized landing pages, sales calls. Tier 2: Account-specific ad campaigns, personalized email sequences, targeted content, webinars, account-level retargeting. Tier 3: Industry-specific nurture sequences, programmatic ads, content syndication, automated social engagement. Measurement: Leading indicators - account engagement score, website visits from target accounts, content consumption, ad engagement, email opens/clicks. Lagging indicators - opportunities created, pipeline generated, win rate, average deal size, sales cycle length, revenue attributed to ABM. ROI calculation: (Revenue from ABM accounts - ABM program costs) / ABM program costs. Target: 3:1 ROI within 6 months. Resource Allocation: ABM Manager (1 FTE), Marketing Operations (0.5 FTE), Content Creator (0.5 FTE), Sales Development Reps (2 FTE for Tier 1), Marketing Technology (0.25 FTE). Budget: $150K-200K for technology, $50K for content/creative, $30K for advertising. Team Structure: ABM Manager reports to CMO, works closely with Sales Ops, coordinates with demand gen team, manages SDRs for Tier 1 accounts."
+      },
+      {
+        "scenario": "A company is implementing a Customer Data Platform (CDP) to address data silos and enable real-time personalization. They have data in: Salesforce CRM, Google Analytics, email platform, e-commerce platform, mobile app, and offline stores. They're experiencing challenges with data quality, identity resolution, and activation across channels.",
+        "question": "Create a CDP implementation plan that addresses: 1) Data integration architecture and identity resolution strategy, 2) Data quality and governance framework, 3) Real-time activation use cases and technical requirements, 4) Privacy and compliance considerations (GDPR, CCPA), 5) Success metrics and ROI measurement approach.",
+        "model_answer": "Integration Architecture: Use CDP as central hub with connectors to: Salesforce (via API for customer data), GA4 (via Measurement Protocol and BigQuery export), Email platform (via API for engagement data), E-commerce (via webhooks and API), Mobile app (via SDK), Offline stores (via POS integration, customer ID matching). Identity Resolution: Implement deterministic matching (email, phone, customer ID) as primary, probabilistic matching (device ID, IP, behavioral patterns) as secondary. Create identity graph linking all identifiers. Use fuzzy matching for name variations, handle identity merging when multiple profiles match. Data Quality Framework: Establish data governance council, define data quality rules (completeness, accuracy, timeliness, consistency), implement data validation at ingestion, create data quality dashboard, establish data refresh schedules, implement data cleansing rules (duplicate removal, standardization), set up data quality scoring. Real-time Activation: Use cases - 1) Website personalization (content, product recommendations based on real-time behavior), 2) Email triggers (abandoned cart, browse abandonment, post-purchase), 3) Ad retargeting (update audiences in real-time), 4) In-app messaging (push notifications based on behavior), 5) Call center (agent sees unified customer view). Technical requirements: Sub-second data processing, event streaming architecture (Kafka, Kinesis), real-time decision engine, API for activation channels, webhook capabilities. Privacy & Compliance: Implement consent management (capture and store consent preferences), right to access (provide data export), right to deletion (anonymize/purge on request), data minimization (only collect necessary data), purpose limitation (use data only for stated purposes), data retention policies (auto-delete after retention period), audit logs for compliance reporting. Success Metrics: Data quality score (completeness, accuracy), identity resolution rate (% of profiles with unified identity), activation rate (% of profiles used in campaigns), personalization lift (revenue from personalized vs non-personalized), customer engagement increase, revenue attribution to CDP, time-to-insight reduction, marketing efficiency (cost per acquisition improvement). ROI: Calculate as (incremental revenue from personalization + cost savings from efficiency) - CDP costs (license, implementation, maintenance). Target 12-18 month payback period."
+      }
+    ],
+    "short_answer": [
+      {
+        "question": "Explain the concept of 'incrementality' in marketing measurement and describe at least three methods for measuring marketing incrementality. Discuss the advantages and limitations of each method.",
+        "model_answer": "Incrementality measures the true causal impact of marketing - the additional value generated that wouldn't have occurred without the marketing activity. Methods: 1) Randomized Controlled Trials (RCTs): Randomly assign users to test (receive marketing) and control (no marketing) groups. Advantages: Gold standard, measures true causality, eliminates selection bias. Limitations: Requires large sample sizes, may not be feasible for all channels, ethical concerns with withholding marketing. 2) Geo-based experiments: Test marketing in some geographic areas, control in others. Advantages: Natural randomization, measures aggregate impact, good for brand campaigns. Limitations: Requires geographic isolation, spillover effects, external factors can confound results. 3) Synthetic control: Use statistical methods to create a 'synthetic' control group from similar markets/segments. Advantages: No need to withhold marketing, can analyze historical data. Limitations: Requires sophisticated statistical expertise, assumptions about similarity, less robust than RCTs. 4) Marketing Mix Modeling (MMM): Statistical modeling of historical data to estimate channel contributions. Advantages: Holistic view, accounts for external factors, no experimentation needed. Limitations: Requires 2+ years of data, doesn't measure causality directly, assumes historical patterns continue."
+      },
+      {
+        "question": "Describe the architecture and key components of a modern marketing technology (MarTech) stack. Explain how these components integrate and the data flow between them.",
+        "model_answer": "Modern MarTech stack architecture: Core components - 1) Customer Data Platform (CDP): Central hub for unified customer data, identity resolution, audience building. 2) CRM: Sales pipeline, customer relationships, account data. 3) Marketing Automation: Email, lead nurturing, workflow automation. 4) Analytics Platform: Web analytics, attribution, reporting (GA4, Adobe Analytics). 5) Advertising Platforms: Paid media management (Google Ads, Facebook, programmatic). 6) Content Management: Website, landing pages, content delivery. 7) Personalization Engine: Real-time content customization. 8) Data Warehouse: Centralized data storage (BigQuery, Snowflake, Redshift). Integration: APIs connect all systems, CDP serves as data orchestration layer, data warehouse provides single source of truth. Data Flow: Customer interactions → Analytics/Platforms → Data Warehouse → CDP (unification) → Activation channels (email, ads, website personalization) → CRM (sales data) → Back to CDP (closed-loop). Key principles: API-first architecture, event-driven data flow, real-time and batch processing, identity resolution at CDP level, privacy-compliant data handling."
+      },
+      {
+        "question": "Explain the concept of 'marketing orchestration' and how it differs from traditional marketing automation. Provide examples of orchestrated customer journeys.",
+        "model_answer": "Marketing orchestration is the coordinated, intelligent delivery of personalized experiences across multiple channels and touchpoints based on real-time customer behavior and data, ensuring consistent messaging and optimal timing. Unlike traditional automation (rule-based, channel-specific, linear workflows), orchestration is: 1) Cross-channel coordinated (email, ads, website, SMS work together), 2) Context-aware (considers full customer context, not just single interaction), 3) Dynamic and adaptive (adjusts based on real-time behavior), 4) Goal-oriented (optimizes for business outcomes, not just sends). Example orchestrated journey: Customer browses product on website → CDP updates profile → Abandoned cart email sent → Customer doesn't open email → Retargeting ad shown with discount → Customer clicks ad → Personalized landing page with cart items → Customer adds to cart but doesn't purchase → SMS sent with urgency message → Customer purchases → Post-purchase email sequence begins → Upsell recommendation on website → Customer service follow-up. All channels work together, timing is optimized, messaging is consistent, and the system adapts based on each interaction."
+      },
+      {
+        "question": "Discuss the impact of privacy regulations (GDPR, CCPA) and browser changes (cookie deprecation) on digital marketing strategies. What are the key adaptations marketers must make?",
+        "model_answer": "Impact: Loss of third-party cookies eliminates cross-site tracking, retargeting becomes more difficult, measurement and attribution are challenged, audience building is restricted. Key adaptations: 1) First-party data strategy: Build direct customer relationships, implement consent management, create value exchange for data (content, discounts, personalization), use progressive profiling. 2) Contextual targeting: Move from behavioral to contextual (content-based) advertising, use semantic analysis, leverage first-party audience data. 3) Privacy-compliant measurement: Server-side tracking, aggregated reporting, differential privacy, consent-based analytics, modeling for attribution gaps. 4) Identity solutions: Implement authenticated experiences (login, email), use hashed email matching, leverage Google's Privacy Sandbox, explore Unified ID 2.0, implement Customer Data Platforms. 5) Direct relationships: Email list building, SMS opt-ins, loyalty programs, owned media channels. 6) New measurement approaches: Incrementality testing, marketing mix modeling, aggregated measurement, probabilistic attribution. 7) Technology investments: CDPs, server-side tracking, consent management platforms, data clean rooms. The future is consent-based, first-party data-driven, and privacy-by-design."
+      }
+    ],
+    "true_false": [
+      {
+        "statement": "Marketing Mix Modeling (MMM) can accurately measure the impact of individual marketing tactics in real-time.",
+        "correct_answer": false,
+        "explanation": "MMM analyzes historical data (typically 2+ years) to estimate channel contributions but doesn't provide real-time measurement. It's better for strategic planning and long-term optimization than tactical, day-to-day decisions."
+      },
+      {
+        "statement": "A Customer Data Platform (CDP) and a Data Management Platform (DMP) serve the same purpose and can be used interchangeably.",
+        "correct_answer": false,
+        "explanation": "CDPs focus on first-party, known customer data for marketing activation and personalization. DMPs focus on third-party, anonymous audience data for advertising. They serve different purposes and complement each other in a complete stack."
+      },
+      {
+        "statement": "Incrementality testing always requires withholding marketing from a control group.",
+        "correct_answer": false,
+        "explanation": "While randomized controlled trials with control groups are the gold standard, geo-based experiments, synthetic control methods, and statistical modeling can measure incrementality without always requiring a true control group that receives no marketing."
+      },
+      {
+        "statement": "Account-Based Marketing (ABM) is only effective for B2B companies with long sales cycles.",
+        "correct_answer": false,
+        "explanation": "While ABM is popular in B2B, the principles apply to B2C high-value customers (luxury brands, financial services, real estate). Any business with high-value, complex sales can benefit from account-based approaches."
+      },
+      {
+        "statement": "Real-time personalization requires sub-second data processing and decision-making capabilities.",
+        "correct_answer": true,
+        "explanation": "True real-time personalization (website content, product recommendations, messaging) must happen within milliseconds to seconds to avoid noticeable delays that degrade user experience. This requires event streaming, in-memory processing, and low-latency decision engines."
+      },
+      {
+        "statement": "Marketing attribution models should be changed quarterly to get the most accurate insights.",
+        "correct_answer": false,
+        "explanation": "Frequent attribution model changes make it impossible to compare performance over time and identify trends. Choose an appropriate model based on business needs and customer journey, then use it consistently for meaningful periods (6-12 months minimum) while understanding its limitations."
+      },
+      {
+        "statement": "Server-side tracking completely solves the problem of cookie deprecation for marketers.",
+        "correct_answer": false,
+        "explanation": "Server-side tracking helps but doesn't completely solve cookie deprecation. It reduces reliance on client-side cookies and improves data quality, but cross-site tracking limitations, privacy regulations, and measurement challenges remain. A comprehensive strategy combining server-side tracking, first-party data, and privacy-compliant solutions is needed."
+      }
+    ]
+  }
+}
+

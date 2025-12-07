@@ -1,0 +1,144 @@
+{
+  "course": "Digital Marketing Fundamentals",
+  "level": "Beginner",
+  "assessment": {
+    "multiple_choice": [
+      {
+        "question": "What is the primary goal of Search Engine Optimization (SEO)?",
+        "options": [
+          "To increase paid advertising revenue",
+          "To improve a website's visibility in organic search results",
+          "To create social media content",
+          "To design website graphics"
+        ],
+        "correct_answer": "To improve a website's visibility in organic search results",
+        "explanation": "SEO focuses on optimizing websites to rank higher in unpaid (organic) search engine results pages, increasing visibility and organic traffic."
+      },
+      {
+        "question": "Which metric measures the percentage of website visitors who complete a desired action?",
+        "options": [
+          "Click-through rate (CTR)",
+          "Conversion rate",
+          "Bounce rate",
+          "Impressions"
+        ],
+        "correct_answer": "Conversion rate",
+        "explanation": "Conversion rate is the percentage of visitors who take a desired action (purchase, sign-up, download) out of the total number of visitors."
+      },
+      {
+        "question": "What does CTR stand for in digital marketing?",
+        "options": [
+          "Content Tracking Report",
+          "Click-Through Rate",
+          "Customer Transaction Record",
+          "Campaign Time Remaining"
+        ],
+        "correct_answer": "Click-Through Rate",
+        "explanation": "CTR (Click-Through Rate) measures the percentage of people who click on a link or advertisement after seeing it, calculated as (clicks ÷ impressions) × 100."
+      },
+      {
+        "question": "Which social media platform is best suited for B2B marketing and professional networking?",
+        "options": [
+          "Instagram",
+          "TikTok",
+          "LinkedIn",
+          "Snapchat"
+        ],
+        "correct_answer": "LinkedIn",
+        "explanation": "LinkedIn is specifically designed for professional networking and B2B marketing, making it ideal for reaching business professionals and decision-makers."
+      },
+      {
+        "question": "What is the purpose of A/B testing in digital marketing?",
+        "options": [
+          "To track website traffic",
+          "To compare two versions of a marketing element to determine which performs better",
+          "To schedule social media posts",
+          "To analyze competitor websites"
+        ],
+        "correct_answer": "To compare two versions of a marketing element to determine which performs better",
+        "explanation": "A/B testing involves comparing two versions (A and B) of a webpage, email, or ad to see which version generates better results, helping optimize marketing performance."
+      }
+    ],
+    "coding_tasks": [
+      {
+        "task": "Create a simple HTML email template for a promotional campaign. Include a header with company name, a main content area with a call-to-action button, and a footer with unsubscribe link. Use inline CSS for email compatibility.",
+        "starter_code": "<!DOCTYPE html>\n<html>\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Email Template</title>\n</head>\n<body>\n    <!-- Your code here -->\n</body>\n</html>",
+        "expected_output": "A complete HTML email template with proper structure, inline CSS styling, header, main content with CTA button, and footer with unsubscribe link.",
+        "evaluation_criteria": [
+          "Proper HTML structure with DOCTYPE and meta tags",
+          "Inline CSS styling (not external stylesheet)",
+          "Header section with company name",
+          "Main content area with promotional text",
+          "Call-to-action button with proper styling",
+          "Footer with unsubscribe link",
+          "Responsive design considerations (table-based layout for email compatibility)"
+        ]
+      },
+      {
+        "task": "Write a JavaScript function to calculate the conversion rate given the number of conversions and total visitors. The function should return the percentage rounded to 2 decimal places.",
+        "starter_code": "function calculateConversionRate(conversions, visitors) {\n    // Your code here\n}",
+        "expected_output": "Function returns conversion rate as a percentage (e.g., 2.45 for 2.45%)",
+        "evaluation_criteria": [
+          "Function correctly calculates conversion rate: (conversions / visitors) × 100",
+          "Handles edge cases (zero visitors, zero conversions)",
+          "Returns result rounded to 2 decimal places",
+          "Proper error handling for invalid inputs"
+        ]
+      }
+    ],
+    "scenario_questions": [
+      {
+        "scenario": "A small e-commerce business selling handmade jewelry has a limited marketing budget of $500/month. They want to increase online sales and brand awareness. Their target audience is women aged 25-45 who appreciate unique, artisanal products.",
+        "question": "What digital marketing strategy would be most effective for this business? Provide a detailed plan including specific platforms, tactics, and how to measure success.",
+        "model_answer": "Given the limited budget and target audience, I recommend: 1) Instagram marketing (visual platform perfect for jewelry, hashtag strategy, user-generated content), 2) Pinterest for product discovery, 3) Email marketing for customer retention, 4) Content marketing with blog posts about jewelry care and styling tips, 5) Influencer partnerships with micro-influencers in the target demographic. Measure success through: conversion rate, cost per acquisition, engagement rate, email open rates, and revenue attribution. Focus on organic growth first, then allocate budget to Instagram/Facebook ads targeting the specific demographic."
+      },
+      {
+        "scenario": "A company's email campaign has an open rate of 15% and a click-through rate of 2%. Industry benchmarks show average open rates of 25% and CTR of 3.5%.",
+        "question": "Identify potential issues causing low performance and recommend specific improvements to increase engagement.",
+        "model_answer": "Potential issues: 1) Poor subject lines (not compelling or personalized), 2) Sending at wrong times, 3) Poor email list quality (inactive subscribers), 4) Email content not relevant to audience, 5) Mobile-unfriendly design, 6) Emails going to spam. Recommendations: A/B test subject lines, segment email list by behavior/interests, clean list (remove inactive subscribers), optimize send times based on analytics, improve mobile responsiveness, ensure proper email authentication (SPF, DKIM), personalize content, add clear CTAs, and test different content formats."
+      }
+    ],
+    "short_answer": [
+      {
+        "question": "Explain the difference between organic reach and paid reach in social media marketing.",
+        "model_answer": "Organic reach refers to the number of people who see your content without any paid promotion - it appears naturally in their feed based on algorithms, follower engagement, and content quality. Paid reach involves paying the platform to show your content to a specific target audience, regardless of whether they follow you. Organic reach is free but limited by algorithms, while paid reach guarantees visibility to your target demographic but requires budget."
+      },
+      {
+        "question": "What is the purpose of a landing page in digital marketing campaigns?",
+        "model_answer": "A landing page is a standalone web page designed specifically for a marketing campaign with a single, focused objective (conversion goal). Its purpose is to convert visitors into leads or customers by providing relevant information, removing distractions, and featuring a clear call-to-action. Unlike regular website pages, landing pages are optimized for specific campaigns and target audiences to maximize conversion rates."
+      },
+      {
+        "question": "Describe what 'bounce rate' means and why it's important for digital marketers.",
+        "model_answer": "Bounce rate is the percentage of visitors who leave a website after viewing only one page without interacting further. It's important because it indicates whether your content and user experience meet visitor expectations. A high bounce rate may signal irrelevant traffic, poor page load times, unappealing content, or navigation issues. Marketers use bounce rate to identify problems with landing pages, content quality, and targeting accuracy."
+      }
+    ],
+    "true_false": [
+      {
+        "statement": "Email marketing has one of the highest ROI (Return on Investment) among digital marketing channels.",
+        "correct_answer": true,
+        "explanation": "Email marketing consistently shows high ROI, often $42 for every $1 spent, because it's cost-effective, allows direct communication with engaged audiences, and enables personalization and automation."
+      },
+      {
+        "statement": "More followers on social media always means better engagement and business results.",
+        "correct_answer": false,
+        "explanation": "Quality matters more than quantity. A smaller, engaged, targeted audience that converts is more valuable than a large follower count with low engagement. Engagement rate and conversion metrics are better indicators of success than follower count alone."
+      },
+      {
+        "statement": "SEO results are immediate and can be achieved within days of implementing optimization techniques.",
+        "correct_answer": false,
+        "explanation": "SEO is a long-term strategy that typically takes 3-6 months or longer to show significant results. Search engines need time to crawl, index, and rank content. Immediate results are rare and usually indicate paid advertising, not organic SEO."
+      },
+      {
+        "statement": "Content marketing focuses on creating and distributing valuable, relevant content to attract and retain a clearly defined audience.",
+        "correct_answer": true,
+        "explanation": "Content marketing is a strategic approach focused on creating valuable, relevant, and consistent content to attract and retain a target audience, ultimately driving profitable customer action without explicitly selling."
+      },
+      {
+        "statement": "All digital marketing campaigns should target the same audience across all platforms.",
+        "correct_answer": false,
+        "explanation": "Different platforms have different user demographics and behaviors. Effective digital marketing requires platform-specific audience targeting and content strategies. What works on LinkedIn may not work on TikTok, and audience preferences vary by platform."
+      }
+    ]
+  }
+}
+
